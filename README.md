@@ -1,5 +1,7 @@
 # 本地知识库RAG智能客服
 基于LangChain+Streamlit+Chroma实现的轻量化私有知识库问答系统，支持文件上传入库、多轮带记忆对话、流式输出。
+<img width="1299" height="837" alt="image" src="https://github.com/user-attachments/assets/34266c26-de2b-4151-b665-de9d1174c527" />
+
 
 ## 技术栈
 1. Web页面：Streamlit
